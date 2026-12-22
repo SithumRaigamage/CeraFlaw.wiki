@@ -73,9 +73,9 @@ the rest is planned for later sprints (see [[Roadmap and Backlog]]).
 - **Sprint 2 Must:** CF-2510 licence and store readiness (Ultralytics weights are
   AGPL-3.0 unless a commercial licence is bought; this blocks sale), CF-1007 ship the
   backend with the desktop app.
-- **Dependabot #37 (numpy >= 2.5.5) is not merged:** numpy 2.5 needs Python 3.12 or
-  later, and CeraFlaw supports and tests on Python 3.11, so CI cannot install it.
-  Merge it only after deciding to drop Python 3.11.
+- **Python 3.11 stays supported** (decided 22 Dec 2026). Dependabot #37 (numpy >= 2.5.5,
+  which needs Python 3.12) was closed.
+
 ## Risks
 
 | Risk | Impact | Mitigation |
